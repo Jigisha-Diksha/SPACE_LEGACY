@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPACE LEGACY artifact",
+  "type": "object",
+  "required": [
+    "artifactId",
+    "officialName",
+    "commonName",
+    "destination",
+    "missionIds",
+    "artifactType",
+    "dates",
+    "currentKnownStatus",
+    "missionObjective",
+    "engineeringExplanation",
+    "scientificInstrumentsOrComponents",
+    "scientificDiscoveries",
+    "missionTimeline",
+    "historicalSignificance",
+    "lastingScientificLegacy",
+    "nssdcReference",
+    "nasaImageReferences",
+    "claimIds",
+    "sourceIds"
+  ],
+  "properties": {
+    "artifactId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "officialName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commonName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "destination": {
+      "type": "string",
+      "enum": ["Moon", "Mars"]
+    },
+    "missionIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "artifactType": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dates": {
+      "type": "object",
+      "required": [
+        "launchDate",
+        "deploymentDate",
+        "landingDate",
+        "missionEndingDate",
+        "lastCommunicationDate"
+      ],
+      "properties": {
+        "launchDate": {
+          "type": ["string", "null"]
+        },
+        "deploymentDate": {
+          "type": ["string", "null"]
+        },
+        "landingDate": {
+          "type": ["string", "null"]
+        },
+        "missionEndingDate": {
+          "type": ["string", "null"]
+        },
+        "lastCommunicationDate": {
+          "type": ["string", "null"]
+        }
+      },
+      "additionalProperties": true
+    },
+    "dateNotes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/note"
+      }
+    },
+    "currentKnownStatus": {
+      "type": "object",
+      "required": ["value", "asOf", "summary"],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": ["operational", "inactive", "mission-ended", "unknown"]
+        },
+        "asOf": {
+          "type": "string",
+          "format": "date"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "missionObjective": {
+      "type": ["string", "null"]
+    },
+    "engineeringExplanation": {
+      "type": ["string", "null"]
+    },
+    "scientificInstrumentsOrComponents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "function", "sourceIds"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "function": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "scientificDiscoveries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claimId", "summary"],
+        "properties": {
+          "claimId": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "missionTimeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "verificationStatus", "sourceIds"],
+        "properties": {
+          "date": {
+            "type": ["string", "null"]
+          },
+          "event": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verificationStatus": {
+            "type": "string",
+            "enum": ["verified", "partially-verified", "unverified"]
+          },
+          "sourceIds": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "historicalSignificance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lastingScientificLegacy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nssdcReference": {
+      "type": "object",
+      "required": ["url", "recordIdentifier", "verificationStatus", "note"],
+      "properties": {
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        },
+        "recordIdentifier": {
+          "type": ["string", "null"]
+        },
+        "verificationStatus": {
+          "type": "string",
+          "enum": [
+            "verified",
+            "url-provided-record-not-retrieved",
+            "not-verified"
+          ]
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nasaImageReferences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "caption", "attribution", "sourceId"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "caption": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "sourceId": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "claimIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nssdcCatalogReferences": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nssdcCatalogReference"
+      }
+    }
+  },
+  "$defs": {
+    "nssdcCatalogReference": {
+      "type": "object",
+      "required": [
+        "catalogIdentifier",
+        "entryTitle",
+        "entityType",
+        "sourceId",
+        "verificationStatus",
+        "verificationNote"
+      ],
+      "properties": {
+        "catalogIdentifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entryTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entityType": {
+          "type": "string",
+          "const": "experiment"
+        },
+        "parentIdentifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "missionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verificationStatus": {
+          "type": "string",
+          "enum": ["verified", "url-provided-record-not-retrieved", "not-verified"]
+        },
+        "verificationNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pageReference": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "note": {
+      "type": "object",
+      "required": ["field", "verificationStatus", "note", "sourceIds"],
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "verificationStatus": {
+          "type": "string",
+          "enum": ["verified", "partially-verified", "unverified"]
+        },
+        "note": {
+          "type": "string"
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

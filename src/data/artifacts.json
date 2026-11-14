@@ -1,0 +1,502 @@
+[
+  {
+    "artifactId": "apollo-11-lunar-laser-retroreflector",
+    "officialName": "Laser Ranging Retro-Reflector (LR3)",
+    "commonName": "Apollo 11 lunar laser retroreflector",
+    "destination": "Moon",
+    "missionIds": ["apollo-11"],
+    "artifactType": "Passive laser-ranging experiment",
+    "dates": {
+      "launchDate": null,
+      "deploymentDate": null,
+      "landingDate": null,
+      "missionEndingDate": null,
+      "lastCommunicationDate": null
+    },
+    "dateNotes": [
+      {
+        "field": "deploymentDate",
+        "verificationStatus": "unverified",
+        "note": "The NASA historical table gives July 21, 1969 as the EASEP command-on date. That is not verified as the exact placement date of the retroreflector itself.",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "field": "launchDate",
+        "verificationStatus": "unverified",
+        "note": "No exact launch date was verified from the accessible exhibit references.",
+        "sourceIds": ["nssdc-apollo-11-info"]
+      }
+    ],
+    "currentKnownStatus": {
+      "value": "unknown",
+      "asOf": "2026-11-14",
+      "summary": "The current operating condition of this specific reflector has not been established by the sources reviewed."
+    },
+    "missionObjective": "Reflect laser light sent from Earth so researchers can measure the Earth-Moon distance and study changes in the Moon's orbit and shape.",
+    "engineeringExplanation": "A retroreflector is a passive array of small mirrors. It sends incoming laser light back toward the direction it came from. Scientists measure how long a laser pulse takes to make the round trip between Earth and the Moon.",
+    "scientificInstrumentsOrComponents": [
+      {
+        "name": "Laser Ranging Retro-Reflector (LR3)",
+        "function": "NASA's historical table identifies 100 corner reflectors for the Apollo 11 experiment; NASA describes the device as a small array of mirrors.",
+        "sourceIds": [
+          "nasa-retroreflectors-apollo-mars",
+          "nasa-apollo-sp4029-alsep-table"
+        ]
+      }
+    ],
+    "scientificDiscoveries": [
+      {
+        "claimId": "lrr-laser-ranging-results",
+        "summary": "NASA says laser-ranging results provide precise measurements of the Moon's orbit and shape, including changes associated with Earth's gravitational pull."
+      }
+    ],
+    "missionTimeline": [
+      {
+        "date": "1969-07",
+        "event": "NASA Goddard describes Apollo-era laser-ranging retroreflectors as part of lunar experiments beginning in July 1969. This month-level statement is not the reflector's exact deployment date.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-gsfc-lunar-laser-ranging"]
+      },
+      {
+        "date": "1969-07-21",
+        "event": "NASA's historical table lists the Apollo 11 EASEP as commanded on. This is not treated as an exact retroreflector deployment date.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "historicalSignificance": "The Apollo 11 retroreflector was a distinct experiment in the Early Apollo Scientific Experiments Package (EASEP), not part of the later ALSEP configuration.",
+    "lastingScientificLegacy": "NASA reported in 2020 that research using Apollo-era lunar retroreflectors continued. That report does not establish this individual reflector's current operating condition.",
+    "nssdcReference": {
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html",
+      "recordIdentifier": null,
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "note": "The supplied NSSDC mission page could not be retrieved. Historical catalog identifiers are recorded separately from the Stage 3E brief and have not been independently checked."
+    },
+    "nssdcCatalogReferences": [
+      {
+        "catalogIdentifier": "69-059C-04",
+        "entryTitle": "Apollo 11 Laser Ranging Retroreflector",
+        "entityType": "experiment",
+        "parentIdentifier": "69-059C",
+        "missionId": "apollo-11",
+        "sourceId": "nssdc-planetology-catalog-1974",
+        "verificationStatus": "url-provided-record-not-retrieved",
+        "verificationNote": "Historical experiment identifier and parent package identifier supplied in the Stage 3E brief; neither the catalog PDF nor the exact page was retrievable for independent verification."
+      }
+    ],
+    "nasaImageReferences": [
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/03/apollo-astronaut-1041.jpg?w=1041",
+        "caption": "Buzz Aldrin carries EASEP components, including the Laser Ranging Retro-Reflector, on the lunar surface.",
+        "attribution": "NASA",
+        "sourceId": "nasa-retroreflectors-apollo-mars"
+      }
+    ],
+    "claimIds": [
+      "lrr-easep-membership",
+      "lrr-laser-ranging-method",
+      "lrr-laser-ranging-results",
+      "lrr-100-corner-reflectors",
+      "lrr-deployment-era-july-1969",
+      "lrr-research-reported-in-2020"
+    ],
+    "sourceIds": [
+      "nssdc-apollo-11-info",
+      "nssdc-planetology-catalog-1974",
+      "nasa-gsfc-lunar-laser-ranging",
+      "nasa-retroreflectors-apollo-mars",
+      "nasa-apollo-sp4029-alsep-table"
+    ]
+  },
+  {
+    "artifactId": "apollo-lunar-surface-experiments-package",
+    "officialName": "Apollo Lunar Surface Experiments Package (ALSEP)",
+    "commonName": "ALSEP",
+    "destination": "Moon",
+    "missionIds": [
+      "apollo-12",
+      "apollo-14",
+      "apollo-15",
+      "apollo-16",
+      "apollo-17"
+    ],
+    "artifactType": "Network of automated lunar surface experiment arrays",
+    "dates": {
+      "launchDate": null,
+      "deploymentDate": null,
+      "landingDate": null,
+      "missionEndingDate": "1977-09-30",
+      "lastCommunicationDate": null
+    },
+    "dateNotes": [
+      {
+        "field": "deploymentDate",
+        "verificationStatus": "partially-verified",
+        "note": "ALSEP consisted of separate arrays at five Apollo sites. NASA sources provide the years the arrays were installed and command-on dates, not an exact equipment-placement date for each item. See the mission timeline.",
+        "sourceIds": [
+          "ntrs-alsep-2018-history",
+          "nasa-apollo-sp4029-alsep-table"
+        ]
+      },
+      {
+        "field": "missionEndingDate",
+        "verificationStatus": "verified",
+        "note": "This is the official termination of ALSEP operations and data receiving/processing, not a claim that hardware was removed from the Moon.",
+        "sourceIds": [
+          "ntrs-alsep-2018-history",
+          "ntrs-alsep-1979-termination"
+        ]
+      }
+    ],
+    "currentKnownStatus": {
+      "value": "mission-ended",
+      "asOf": "2026-11-14",
+      "summary": "ALSEP operations and scientific-data receiving/processing were terminated on September 30, 1977. The physical condition and continued presence of individual equipment are not established here."
+    },
+    "missionObjective": "Automated experiment stations at five Apollo landing sites collected lunar science measurements and transmitted data to Earth.",
+    "engineeringExplanation": "Each ALSEP array was a group of automated instruments set up on the lunar surface. The instruments sent measurements to Earth, where scientists and mission teams could receive and process the data.",
+    "scientificInstrumentsOrComponents": [
+      {
+        "name": "Heat Flow Experiment",
+        "function": "Listed for the Apollo 15 and Apollo 17 arrays in NASA's historical experiment table.",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "name": "Active Seismic Experiment",
+        "function": "Listed for the Apollo 14 and Apollo 16 arrays in NASA's historical experiment table.",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "name": "Laser Ranging Retroreflector",
+        "function": "NASA's table lists separate lunar laser-ranging reflectors with the Apollo 14 and Apollo 15 arrays. The Apollo 11 reflector is separately associated with EASEP.",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "name": "Passive Seismic Experiment Package (PSEP)",
+        "function": "NASA's 2018 historical article says the accepted ALSEP experiment was designed to record meteorite impacts and moonquakes and could detect astronauts' footsteps. The article also notes that EASEP included a PSEP; this does not make the Apollo 11 Laser Ranging Retro-Reflector an ALSEP component.",
+        "sourceIds": ["nasa-alsep-first-package-accepted-2018"]
+      },
+      {
+        "name": "Lunar Surface Magnetometer (LSM)",
+        "function": "NASA's 2018 historical article says the instrument measured variations in the lunar magnetic field.",
+        "sourceIds": ["nasa-alsep-first-package-accepted-2018"]
+      },
+      {
+        "name": "Solar Wind Spectrometer (SWS)",
+        "function": "NASA's 2018 historical article says the instrument measured the energy, density, direction and variations in travel of particles emitted by the Sun.",
+        "sourceIds": ["nasa-alsep-first-package-accepted-2018"]
+      },
+      {
+        "name": "Suprathermal Ion Detector Experiment (SIDE) and Cold Cathode Ion Gauge Experiment (CCGE)",
+        "function": "NASA's 2018 historical article says these experiments measured the number and types of ions on the Moon.",
+        "sourceIds": ["nasa-alsep-first-package-accepted-2018"]
+      },
+      {
+        "name": "Radioisotope Thermoelectric Generator (RTG)",
+        "function": "NASA's 2018 historical article says the RTG used heat from plutonium-238 decay to provide 70 watts of power to the experiments.",
+        "sourceIds": ["nasa-alsep-first-package-accepted-2018"]
+      }
+    ],
+    "scientificDiscoveries": [
+      {
+        "claimId": "alsep-general-science-return",
+        "summary": "NASA's historical article says the lunar-surface experiment packages provided new information about the Moon, its environment and its interior; it does not identify a specific result for each ALSEP instrument."
+      }
+    ],
+    "missionTimeline": [
+      {
+        "date": "1969-11-19",
+        "event": "Apollo 12 ALSEP array commanded on. NASA's table records this command date; it is not presented as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "date": "1971-02-05",
+        "event": "Apollo 14 ALSEP array commanded on. NASA's table records this command date; it is not presented as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "date": "1971-07-31",
+        "event": "Apollo 15 ALSEP array commanded on. NASA's table records this command date; it is not presented as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "date": "1972-04-21",
+        "event": "Apollo 16 ALSEP array commanded on. NASA's table records this command date; it is not presented as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "date": "1972-12-12",
+        "event": "Apollo 17 ALSEP array commanded on. NASA's table records this command date; it is not presented as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      },
+      {
+        "date": "1977-09-30",
+        "event": "ALSEP operations were terminated and NASA discontinued receiving and processing scientific data from the lunar equipment.",
+        "verificationStatus": "verified",
+        "sourceIds": [
+          "ntrs-alsep-2018-history",
+          "ntrs-alsep-1979-termination"
+        ]
+      }
+    ],
+    "historicalSignificance": "ALSEP extended lunar surface science beyond individual astronaut visits through automated instrument arrays at the Apollo 12, 14, 15, 16 and 17 sites.",
+    "lastingScientificLegacy": "NASA's Apollo Lunar Data Project describes recovery, digitization and restoration work on Apollo science and technical records. Specific ALSEP scientific findings are not summarized here until their claim-level evidence is reviewed.",
+    "nssdcReference": {
+      "url": null,
+      "recordIdentifier": null,
+      "verificationStatus": "not-verified",
+      "note": "Mission-level historical catalog identifiers are recorded from the Stage 3E brief but were not independently verified because the catalog PDF could not be retrieved. The cited NTRS identifiers are report identifiers, not NSSDC catalog identifiers."
+    },
+    "nasaImageReferences": [],
+    "claimIds": [
+      "alsep-installed-at-five-sites",
+      "apollo11-easep-is-distinct",
+      "alsep-instruments-transmitted-data",
+      "alsep-command-on-dates",
+      "alsep-component-assignments",
+      "alsep-operations-ended",
+      "alsep-data-recovery",
+      "alsep-psep-science-objective",
+      "alsep-lsm-magnetic-field-objective",
+      "alsep-sws-solar-particle-objective",
+      "alsep-side-ccge-ion-objective",
+      "alsep-rtg-power-output",
+      "alsep-general-science-return"
+    ],
+    "sourceIds": [
+      "ntrs-alsep-2018-history",
+      "ntrs-alsep-1979-termination",
+      "nasa-apollo-sp4029-alsep-table",
+      "nssdc-planetology-catalog-1974",
+      "nasa-alsep-first-package-accepted-2018"
+    ]
+  },
+  {
+    "artifactId": "mars-exploration-rover-spirit",
+    "officialName": "Mars Exploration Rover A (Spirit)",
+    "commonName": "Spirit",
+    "destination": "Mars",
+    "missionIds": ["mer-spirit"],
+    "artifactType": "Mobile robotic Mars rover",
+    "dates": {
+      "launchDate": null,
+      "deploymentDate": null,
+      "landingDate": null,
+      "missionEndingDate": "2011-05",
+      "lastCommunicationDate": "2010-03"
+    },
+    "dateNotes": [
+      {
+        "field": "landingDate",
+        "verificationStatus": "partially-verified",
+        "note": "The accessible NASA release places Spirit's landing 20 days before Opportunity's January 24, 2004 landing, in Gusev Crater, but does not state Spirit's exact calendar date in the retrieved text.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "field": "lastCommunicationDate",
+        "verificationStatus": "unverified",
+        "note": "The March 2010 month was supplied in the project brief. The linked NASA Spirit mission page could not be retrieved for independent verification in this environment.",
+        "sourceIds": ["nasa-mer-spirit-profile"]
+      },
+      {
+        "field": "missionEndingDate",
+        "verificationStatus": "partially-verified",
+        "note": "NASA's accessible release says Spirit's mission wrapped up in May 2011. The exact May 25 date supplied in the project brief could not be independently verified here.",
+        "sourceIds": [
+          "nasa-opportunity-end-2019",
+          "nasa-mer-spirit-profile"
+        ]
+      }
+    ],
+    "currentKnownStatus": {
+      "value": "mission-ended",
+      "asOf": "2026-11-14",
+      "summary": "NASA's 2019 release says Spirit's mission wrapped up in May 2011. This describes the mission, not the physical state or removal of the rover."
+    },
+    "missionObjective": "The Mars Exploration Rovers sought historical evidence about Mars' climate and water at sites where conditions may once have been favorable for life.",
+    "engineeringExplanation": "NASA identifies Spirit and Opportunity as twin rovers. A Spirit-specific instrument inventory and detailed engineering description are left for a later source review rather than inferred from the Opportunity record.",
+    "scientificInstrumentsOrComponents": [],
+    "scientificDiscoveries": [
+      {
+        "claimId": "mer-paired-rover-water-evidence",
+        "summary": "NASA attributes evidence about ancient water and past Martian environments to the combined Spirit and Opportunity mission; the retrieved source does not assign this result to Spirit alone."
+      }
+    ],
+    "missionTimeline": [
+      {
+        "date": null,
+        "event": "NASA's 2019 release says Spirit landed 20 days before Opportunity in Gusev Crater, on the other side of Mars. An exact Spirit landing date is not asserted from that relative statement.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2010-03",
+        "event": "Last communication month provided in the project brief; the linked NASA Spirit mission page was not retrievable for verification.",
+        "verificationStatus": "unverified",
+        "sourceIds": ["nasa-mer-spirit-profile"]
+      },
+      {
+        "date": "2011-05",
+        "event": "NASA's Opportunity mission-end release says Spirit's mission wrapped up in May 2011.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2011-05-25",
+        "event": "Exact date NASA ended contact attempts, supplied in the project brief; not independently verified from the linked NASA Spirit profile in this environment.",
+        "verificationStatus": "unverified",
+        "sourceIds": ["nasa-mer-spirit-profile"]
+      }
+    ],
+    "historicalSignificance": "Spirit was one of the twin Mars Exploration Rovers. NASA's 2019 release reports that it traveled almost five miles before its mission wrapped up in May 2011.",
+    "lastingScientificLegacy": "Spirit's results form part of the paired MER mission record. The evidence reviewed here does not separate every scientific result by rover.",
+    "nssdcReference": {
+      "url": null,
+      "recordIdentifier": null,
+      "verificationStatus": "not-verified",
+      "note": "No specific NSSDC catalog record URL or identifier was verified."
+    },
+    "nasaImageReferences": [],
+    "claimIds": [
+      "spirit-primary-objective",
+      "spirit-twin-rovers",
+      "spirit-relative-landing",
+      "spirit-last-communication-month",
+      "spirit-mission-ended-may-2011",
+      "spirit-contact-attempts-ended-exact-date",
+      "spirit-distance-before-end",
+      "mer-paired-rover-water-evidence"
+    ],
+    "sourceIds": [
+      "nasa-mer-spirit-profile",
+      "nasa-opportunity-end-2019"
+    ]
+  },
+  {
+    "artifactId": "mars-exploration-rover-opportunity",
+    "officialName": "Mars Exploration Rover B (Opportunity)",
+    "commonName": "Opportunity",
+    "destination": "Mars",
+    "missionIds": ["mer-opportunity"],
+    "artifactType": "Mobile robotic Mars rover",
+    "dates": {
+      "launchDate": null,
+      "deploymentDate": null,
+      "landingDate": "2004-01-24",
+      "missionEndingDate": "2019-02-13",
+      "lastCommunicationDate": "2018-06-10"
+    },
+    "dateNotes": [
+      {
+        "field": "launchDate",
+        "verificationStatus": "unverified",
+        "note": "NASA's release says Opportunity landed seven months after launch but the retrieved text does not give the launch date. No exact date is inferred.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "field": "landingDate",
+        "verificationStatus": "verified",
+        "note": "NASA's release gives January 24, 2004.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "field": "lastCommunicationDate",
+        "verificationStatus": "verified",
+        "note": "NASA's release gives June 10, 2018 as the date the final communication was received.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "field": "missionEndingDate",
+        "verificationStatus": "verified",
+        "note": "NASA announced the mission's end on February 13, 2019. This is not a date of hardware disappearance or removal.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      }
+    ],
+    "currentKnownStatus": {
+      "value": "mission-ended",
+      "asOf": "2026-11-14",
+      "summary": "NASA declared the Opportunity mission ended on February 13, 2019. The rover remains a physical artifact on Mars; no removal is implied."
+    },
+    "missionObjective": "The Mars Exploration Rovers sought historical evidence about Mars' climate and water at sites where conditions may once have been favorable for life.",
+    "engineeringExplanation": "Opportunity was solar-powered. It could move across the surface and inspect rocks using tools such as a brush, spectrometers and a microscopic imager. Its front hazard-avoidance camera also recorded images during surface operations.",
+    "scientificInstrumentsOrComponents": [
+      {
+        "name": "Solar power system",
+        "function": "NASA describes Opportunity as solar-powered.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "name": "Front hazard-avoidance camera",
+        "function": "NASA identifies this camera as the source of an image of the rover's shadow while it moved into Endurance Crater.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "name": "Rock brush, spectrometers and microscopic imager",
+        "function": "NASA reports that a brush prepared rock targets for inspection with spectrometers and a microscopic imager.",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      }
+    ],
+    "scientificDiscoveries": [
+      {
+        "claimId": "opportunity-water-evidence",
+        "summary": "NASA reports that Opportunity found hematite at its landing site and evidence of ancient water at Meridiani Planum and Endeavour Crater."
+      }
+    ],
+    "missionTimeline": [
+      {
+        "date": "2004-01-24",
+        "event": "Opportunity landed in the Meridiani Planum region of Mars.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2018-06-10",
+        "event": "NASA received Opportunity's final communication after a Mars-wide dust storm.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2019-02-13",
+        "event": "NASA declared the Opportunity mission ended after recovery efforts did not restore contact.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      }
+    ],
+    "historicalSignificance": "Designed for a 90-Martian-day mission, Opportunity explored Mars for almost 15 years and traveled more than 45 kilometers, according to NASA.",
+    "lastingScientificLegacy": "Opportunity provided evidence that ancient Mars had conditions involving liquid water. Its results helped shape scientific understanding of the planet's past habitability.",
+    "nssdcReference": {
+      "url": null,
+      "recordIdentifier": null,
+      "verificationStatus": "not-verified",
+      "note": "No specific NSSDC catalog record URL or identifier was verified."
+    },
+    "nasaImageReferences": [
+      {
+        "url": "https://www.nasa.gov/wp-content/uploads/2019/02/m19-004.jpg?w=2048",
+        "caption": "Opportunity's shadow on sol 180 as it moved farther into Endurance Crater.",
+        "attribution": "NASA/JPL-Caltech",
+        "sourceId": "nasa-opportunity-end-2019"
+      }
+    ],
+    "claimIds": [
+      "mer-primary-objective",
+      "mer-twin-rovers",
+      "opportunity-landing-date",
+      "opportunity-last-communication",
+      "opportunity-mission-ended",
+      "opportunity-solar-powered",
+      "opportunity-water-evidence",
+      "opportunity-instruments",
+      "opportunity-longevity-and-distance"
+    ],
+    "sourceIds": [
+      "nasa-mer-opportunity-profile",
+      "nasa-opportunity-end-2019"
+    ]
+  }
+]

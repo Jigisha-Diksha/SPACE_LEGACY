@@ -1,0 +1,182 @@
+[
+  {
+    "sourceId": "nssdc-apollo-11-info",
+    "title": "Apollo 11 Mission Information",
+    "organization": "NASA Space Science Data Coordinated Archive (NSSDC)",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo11info.html",
+    "sourceType": "NSSDC mission information page",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "blocked",
+    "claimsSupported": [],
+    "verificationNote": "URL supplied in the project brief. Retrieval was blocked in this environment, so page contents and a specific catalog identifier were not verified."
+  },
+  {
+    "sourceId": "nasa-gsfc-lunar-laser-ranging",
+    "title": "Lunar Laser Ranging (LLR)",
+    "organization": "NASA Goddard Space Flight Center",
+    "url": "https://science.gsfc.nasa.gov/solarsystem/planetarysystems/projects/605/",
+    "sourceType": "NASA project overview",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "retrieved",
+    "claimsSupported": [
+      "lrr-research-reported-in-2020",
+      "lrr-deployment-era-july-1969"
+    ],
+    "verificationNote": "Page text was retrieved and reviewed."
+  },
+  {
+    "sourceId": "nasa-retroreflectors-apollo-mars",
+    "title": "Retroreflectors: From Apollo to Mars",
+    "organization": "NASA",
+    "url": "https://www.nasa.gov/image-article/retroreflectors-from-apollo-mars/",
+    "sourceType": "NASA image article",
+    "publicationDate": "2020-09-30",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "retrieved",
+    "claimsSupported": [
+      "lrr-easep-membership",
+      "lrr-laser-ranging-method",
+      "lrr-laser-ranging-results",
+      "lrr-research-reported-in-2020",
+      "apollo11-easep-is-distinct"
+    ],
+    "verificationNote": "Article text, image caption and NASA image credit were retrieved and reviewed."
+  },
+  {
+    "sourceId": "ntrs-alsep-2018-history",
+    "title": "History and Status of ALSEP and the Apollo Lunar Data Project",
+    "organization": "NASA Goddard Space Flight Center; NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20180008613.pdf",
+    "sourceType": "NASA technical report abstract",
+    "recordIdentifier": "20180008613",
+    "publicationDate": "2018-12-10",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "metadata-retrieved",
+    "claimsSupported": [
+      "alsep-installed-at-five-sites",
+      "apollo11-easep-is-distinct",
+      "alsep-instruments-transmitted-data",
+      "alsep-operations-ended",
+      "alsep-data-recovery"
+    ],
+    "verificationNote": "The NTRS record and abstract were reviewed in the browser. The linked full PDF was not reviewed."
+  },
+  {
+    "sourceId": "ntrs-alsep-1979-termination",
+    "title": "ALSEP Termination Report",
+    "organization": "NASA Johnson Space Center; NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.gov/19790014808.pdf",
+    "sourceType": "NASA reference publication abstract",
+    "recordIdentifier": "19790014808",
+    "publicationDate": "1979-04-01",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "metadata-retrieved",
+    "claimsSupported": ["alsep-operations-ended"],
+    "verificationNote": "The NTRS record and abstract were reviewed in the browser. The linked full PDF was not reviewed."
+  },
+  {
+    "sourceId": "nasa-apollo-sp4029-alsep-table",
+    "title": "Lunar Surface Experiments Package Arrays and Status",
+    "organization": "NASA History Office",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-31_ALSEP_Arrays_and_Status.htm",
+    "sourceType": "NASA historical reference table",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "retrieved",
+    "claimsSupported": [
+      "lrr-100-corner-reflectors",
+      "apollo11-easep-is-distinct",
+      "alsep-command-on-dates",
+      "alsep-component-assignments"
+    ],
+    "verificationNote": "Table rows and footnotes were retrieved and reviewed. Command-on dates are not interpreted as exact physical deployment times."
+  },
+  {
+    "sourceId": "nasa-mer-spirit-profile",
+    "title": "Mars Exploration Rover Spirit Mission",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/mission/mer-spirit/",
+    "sourceType": "NASA mission profile",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "blocked",
+    "claimsSupported": [
+      "spirit-last-communication-month",
+      "spirit-contact-attempts-ended-exact-date"
+    ],
+    "verificationNote": "URL supplied in the project brief. Retrieval failed in this environment. Linked claims are pending source review and are marked unverified."
+  },
+  {
+    "sourceId": "nasa-mer-opportunity-profile",
+    "title": "Mars Exploration Rover Opportunity Mission",
+    "organization": "NASA Science",
+    "url": "https://science.nasa.gov/mission/mer-opportunity/",
+    "sourceType": "NASA mission profile",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "blocked",
+    "claimsSupported": [],
+    "verificationNote": "URL supplied in the project brief. Retrieval failed in this environment; the NASA news release is used for verified Opportunity facts in this data set."
+  },
+  {
+    "sourceId": "nasa-opportunity-end-2019",
+    "title": "NASA's Record-Setting Opportunity Rover Mission on Mars Comes to End",
+    "organization": "NASA",
+    "url": "https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end/",
+    "sourceType": "NASA news release",
+    "publicationDate": "2019-02-13",
+    "accessedAt": "2026-11-14",
+    "retrievalStatus": "retrieved",
+    "claimsSupported": [
+      "mer-primary-objective",
+      "mer-twin-rovers",
+      "spirit-primary-objective",
+      "spirit-twin-rovers",
+      "spirit-relative-landing",
+      "spirit-mission-ended-may-2011",
+      "spirit-distance-before-end",
+      "mer-paired-rover-water-evidence",
+      "opportunity-landing-date",
+      "opportunity-last-communication",
+      "opportunity-mission-ended",
+      "opportunity-solar-powered",
+      "opportunity-water-evidence",
+      "opportunity-instruments",
+      "opportunity-longevity-and-distance"
+    ],
+    "verificationNote": "Full release text, including the mission timeline, selected science results and image attribution, was retrieved and reviewed."
+  },
+  {
+    "sourceId": "nssdc-planetology-catalog-1974",
+    "title": "Data Catalog of Satellite Experiments — Planetology, Supplement No. 2d",
+    "organization": "National Space Science Data Center (NSSDC); NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/api/citations/19750007503/downloads/19750007503.pdf",
+    "sourceType": "Historical satellite experiment catalog",
+    "publisher": "National Space Science Data Center (NSSDC), NASA",
+    "publicationDate": "1974-12",
+    "accessedAt": "2026-11-14",
+    "accessStatus": "blocked",
+    "retrievalStatus": "blocked",
+    "catalogIdentifier": "NSSDC 74-15d",
+    "claimsSupported": [],
+    "verificationNote": "The catalog title, publication identifier, entry labels and historical IDs recorded in mission/artifact references were supplied in the Stage 3E brief. The PDF could not be retrieved for independent verification, and no exact page references were available. This catalog does not establish current instrument operation."
+  },
+  {
+    "sourceId": "nasa-alsep-first-package-accepted-2018",
+    "title": "50 Years Ago: First Apollo Lunar Surface Experiment Package Accepted",
+    "organization": "NASA Johnson Space Center",
+    "url": "https://www.nasa.gov/history/50-years-ago-first-apollo-lunar-surface-experiment-package-accepted/",
+    "sourceType": "NASA historical article",
+    "publisher": "NASA",
+    "publicationDate": "2018-07-19",
+    "accessedAt": "2026-11-14",
+    "accessStatus": "retrieved",
+    "retrievalStatus": "retrieved",
+    "claimsSupported": [
+      "alsep-psep-science-objective",
+      "alsep-lsm-magnetic-field-objective",
+      "alsep-sws-solar-particle-objective",
+      "alsep-side-ccge-ion-objective",
+      "alsep-rtg-power-output",
+      "alsep-general-science-return"
+    ],
+    "verificationNote": "NASA historical article by John Uri, Johnson Space Center; article text was retrieved and reviewed. It directly describes the accepted experiments and their stated purposes, and gives only a broad summary of scientific return rather than individual measured discoveries."
+  }
+]

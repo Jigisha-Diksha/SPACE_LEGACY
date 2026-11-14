@@ -1,0 +1,283 @@
+[
+  {
+    "missionId": "apollo-11",
+    "officialName": "Apollo 11",
+    "commonName": "Apollo 11",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": null,
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-11-lunar-laser-retroreflector"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "69-059C",
+      "entryTitle": "Apollo 11 LM/EASEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1969-07-21",
+        "event": "NASA's historical table records the EASEP as commanded on. This is not treated as the exact placement date of the retroreflector.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-apollo-11-info",
+      "nssdc-planetology-catalog-1974",
+      "nasa-retroreflectors-apollo-mars",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Exact mission launch and landing dates are not populated from the references reviewed in this phase."
+  },
+  {
+    "missionId": "apollo-12",
+    "officialName": "Apollo 12",
+    "commonName": "Apollo 12",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": "Deploy an ALSEP scientific experiment array at the lunar site.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-lunar-surface-experiments-package"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "69-099C",
+      "entryTitle": "Apollo 12 LM/ALSEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1969-11-19",
+        "event": "ALSEP array commanded on; NASA's table does not identify this as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-planetology-catalog-1974",
+      "ntrs-alsep-2018-history",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Launch and landing dates are not populated in this data set."
+  },
+  {
+    "missionId": "apollo-14",
+    "officialName": "Apollo 14",
+    "commonName": "Apollo 14",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": "Deploy an ALSEP scientific experiment array at the lunar site.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-lunar-surface-experiments-package"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "71-008C",
+      "entryTitle": "Apollo 14 LM/ALSEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1971-02-05",
+        "event": "ALSEP array commanded on; NASA's table does not identify this as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-planetology-catalog-1974",
+      "ntrs-alsep-2018-history",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Launch and landing dates are not populated in this data set."
+  },
+  {
+    "missionId": "apollo-15",
+    "officialName": "Apollo 15",
+    "commonName": "Apollo 15",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": "Deploy an ALSEP scientific experiment array at the lunar site.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-lunar-surface-experiments-package"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "71-063C",
+      "entryTitle": "Apollo 15 LM/ALSEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1971-07-31",
+        "event": "ALSEP array commanded on; NASA's table does not identify this as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-planetology-catalog-1974",
+      "ntrs-alsep-2018-history",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Launch and landing dates are not populated in this data set."
+  },
+  {
+    "missionId": "apollo-16",
+    "officialName": "Apollo 16",
+    "commonName": "Apollo 16",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": "Deploy an ALSEP scientific experiment array at the lunar site.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-lunar-surface-experiments-package"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "72-031C",
+      "entryTitle": "Apollo 16 LM/ALSEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1972-04-21",
+        "event": "ALSEP array commanded on; NASA's table does not identify this as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-planetology-catalog-1974",
+      "ntrs-alsep-2018-history",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Launch and landing dates are not populated in this data set."
+  },
+  {
+    "missionId": "apollo-17",
+    "officialName": "Apollo 17",
+    "commonName": "Apollo 17",
+    "program": "Apollo",
+    "destination": "Moon",
+    "missionObjective": "Deploy an ALSEP scientific experiment array at the lunar site.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": null,
+    "artifactIds": ["apollo-lunar-surface-experiments-package"],
+    "nssdcCatalogReference": {
+      "catalogIdentifier": "72-096C",
+      "entryTitle": "Apollo 17 LM/ALSEP",
+      "entityType": "spacecraft-package",
+      "sourceId": "nssdc-planetology-catalog-1974",
+      "verificationStatus": "url-provided-record-not-retrieved",
+      "verificationNote": "Historical package identifier supplied in the Stage 3E brief; the catalog PDF and exact page were not retrievable for independent verification."
+    },
+    "timeline": [
+      {
+        "date": "1972-12-12",
+        "event": "ALSEP array commanded on; NASA's table does not identify this as the exact deployment time.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-apollo-sp4029-alsep-table"]
+      }
+    ],
+    "sourceIds": [
+      "nssdc-planetology-catalog-1974",
+      "ntrs-alsep-2018-history",
+      "nasa-apollo-sp4029-alsep-table"
+    ],
+    "verificationNote": "Launch and landing dates are not populated in this data set."
+  },
+  {
+    "missionId": "mer-spirit",
+    "officialName": "Mars Exploration Rover A",
+    "commonName": "Spirit",
+    "program": "Mars Exploration Rover",
+    "destination": "Mars",
+    "missionObjective": "Seek historical evidence about Mars' climate and water at sites where conditions may once have been favorable for life.",
+    "launchDate": null,
+    "landingDate": null,
+    "missionEndingDate": "2011-05",
+    "lastCommunicationDate": "2010-03",
+    "artifactIds": ["mars-exploration-rover-spirit"],
+    "timeline": [
+      {
+        "date": "2010-03",
+        "event": "Last communication month supplied in the project brief; awaiting verification from the NASA Spirit profile.",
+        "verificationStatus": "unverified",
+        "sourceIds": ["nasa-mer-spirit-profile"]
+      },
+      {
+        "date": "2011-05",
+        "event": "NASA's 2019 release says Spirit's mission wrapped up in May 2011.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2011-05-25",
+        "event": "Exact end-of-contact-attempts date supplied in the project brief; awaiting verification from the NASA Spirit profile.",
+        "verificationStatus": "unverified",
+        "sourceIds": ["nasa-mer-spirit-profile"]
+      }
+    ],
+    "sourceIds": [
+      "nasa-mer-spirit-profile",
+      "nasa-opportunity-end-2019"
+    ],
+    "verificationNote": "The NASA release verifies the mission-ending month but not the exact last-communication month or contact-attempt date in the retrieved text."
+  },
+  {
+    "missionId": "mer-opportunity",
+    "officialName": "Mars Exploration Rover B",
+    "commonName": "Opportunity",
+    "program": "Mars Exploration Rover",
+    "destination": "Mars",
+    "missionObjective": "Seek historical evidence about Mars' climate and water at sites where conditions may once have been favorable for life.",
+    "launchDate": null,
+    "landingDate": "2004-01-24",
+    "missionEndingDate": "2019-02-13",
+    "lastCommunicationDate": "2018-06-10",
+    "artifactIds": ["mars-exploration-rover-opportunity"],
+    "timeline": [
+      {
+        "date": "2004-01-24",
+        "event": "Opportunity landed in the Meridiani Planum region of Mars.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2018-06-10",
+        "event": "NASA received Opportunity's final communication.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      },
+      {
+        "date": "2019-02-13",
+        "event": "NASA declared the Opportunity mission ended.",
+        "verificationStatus": "verified",
+        "sourceIds": ["nasa-opportunity-end-2019"]
+      }
+    ],
+    "sourceIds": [
+      "nasa-mer-opportunity-profile",
+      "nasa-opportunity-end-2019"
+    ],
+    "verificationNote": "NASA's release does not provide an exact launch date in the retrieved text."
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPACE LEGACY source",
+  "type": "object",
+  "required": [
+    "sourceId",
+    "title",
+    "organization",
+    "url",
+    "sourceType",
+    "accessedAt",
+    "claimsSupported"
+  ],
+  "properties": {
+    "sourceId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "organization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sourceType": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accessedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "publicationDate": {
+      "type": "string",
+      "pattern": "^\\d{4}(-\\d{2}(-\\d{2})?)?$"
+    },
+    "accessStatus": {
+      "type": "string",
+      "enum": ["retrieved", "metadata-retrieved", "blocked"]
+    },
+    "catalogIdentifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pageReference": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claimsSupported": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "retrievalStatus": {
+      "type": "string",
+      "enum": ["retrieved", "metadata-retrieved", "blocked"]
+    },
+    "verificationNote": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

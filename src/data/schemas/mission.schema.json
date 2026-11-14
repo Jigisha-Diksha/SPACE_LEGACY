@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPACE LEGACY mission",
+  "type": "object",
+  "required": [
+    "missionId",
+    "officialName",
+    "commonName",
+    "program",
+    "destination",
+    "missionObjective",
+    "launchDate",
+    "landingDate",
+    "missionEndingDate",
+    "artifactIds",
+    "timeline",
+    "sourceIds"
+  ],
+  "properties": {
+    "missionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "officialName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "commonName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "program": {
+      "type": "string",
+      "minLength": 1
+    },
+    "destination": {
+      "type": "string",
+      "enum": ["Moon", "Mars"]
+    },
+    "missionObjective": {
+      "type": ["string", "null"]
+    },
+    "launchDate": {
+      "type": ["string", "null"]
+    },
+    "landingDate": {
+      "type": ["string", "null"]
+    },
+    "missionEndingDate": {
+      "type": ["string", "null"]
+    },
+    "artifactIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event", "verificationStatus", "sourceIds"],
+        "properties": {
+          "date": {
+            "type": ["string", "null"]
+          },
+          "event": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verificationStatus": {
+            "type": "string",
+            "enum": ["verified", "partially-verified", "unverified"]
+          },
+          "sourceIds": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nssdcCatalogReference": {
+      "$ref": "#/$defs/nssdcCatalogReference"
+    }
+  },
+  "$defs": {
+    "nssdcCatalogReference": {
+      "type": "object",
+      "required": [
+        "catalogIdentifier",
+        "entryTitle",
+        "entityType",
+        "sourceId",
+        "verificationStatus",
+        "verificationNote"
+      ],
+      "properties": {
+        "catalogIdentifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entryTitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entityType": {
+          "type": "string",
+          "const": "spacecraft-package"
+        },
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verificationStatus": {
+          "type": "string",
+          "enum": ["verified", "url-provided-record-not-retrieved", "not-verified"]
+        },
+        "verificationNote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pageReference": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}

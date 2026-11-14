@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/explore</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/timeline</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/discovery-room</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/evidence</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/about</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/artifacts/apollo-11-lunar-laser-retroreflector</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/artifacts/apollo-lunar-surface-experiments-package</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/artifacts/mars-exploration-rover-spirit</loc>
+  </url>
+  <url>
+    <loc>https://space-legacy-museum.netlify.app/artifacts/mars-exploration-rover-opportunity</loc>
+  </url>
+</urlset>
