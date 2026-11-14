@@ -27,6 +27,10 @@
   <img src="https://img.shields.io/badge/Tailwind%20CSS-4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
 </p>
 
+<p align="center">
+  <img src="./docs/space-legacy-overview.svg" alt="SPACE LEGACY infographic: 4 artifacts, 8 missions, 36 scientific claims, 11 sources, 14 dated events, and 4 learning guides, connected through an artifact-to-evidence story path." width="100%" />
+</p>
+
 ---
 
 ## A legacy you can explore
@@ -48,19 +52,18 @@ Created for the **2026 NASA Space Apps Challenge**, SPACE LEGACY is an independe
 | **Discovery Room** | Use four student-friendly learning guides to connect artifacts, missions, and evidence. |
 | **About and methodology** | Learn how the project handles sources, uncertainty, and educational framing. |
 
-### Current collection
+### A visitor's journey
 
-The current data snapshot contains:
+```mermaid
+flowchart LR
+    A["Choose Moon or Mars"] --> B["Explore an artifact"]
+    B --> C["Follow mission events"]
+    B --> D["Inspect claims and sources"]
+    C --> D
+    D --> E["Continue learning in Discovery Room"]
+```
 
-| Artifacts | Missions | Scientific claims | Sources |
-| ---: | ---: | ---: | ---: |
-| 4 | 8 | 36 | 11 |
-
-| Dated timeline events | Learning guides | Validated quiz questions | Backend or account |
-| ---: | ---: | ---: | ---: |
-| 14 | 4 | 0 | Not required |
-
-Quiz questions are not available yet because the project has no validated quiz records. The museum does not invent questions, answers, or explanations to fill that gap.
+The infographic above summarizes the current data snapshot. Interactive quiz questions are not available because no validated quiz records exist; the museum does not invent questions, answers, or explanations to fill that gap.
 
 ## Research and evidence
 
